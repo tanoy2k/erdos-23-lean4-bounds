@@ -1,0 +1,26 @@
+# Standalone Lean 4 + Mathlib build specification for Erdos Problem #23 partial theorems.
+name = "Erdos23Lean4Bounds"
+version = "1.0.0"
+defaultTargets = ["Erdos23Bounds"]
+
+[leanOptions]
+pp.unicode.fun = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Erdos23Bounds"
+roots = [
+  "p23_i2_core_stability",
+  "p23_i2_far_core",
+  "p23_i3_edge_shell_moment",
+  "p23_i3_shell",
+  "p23_i4_critical_expansion",
+  "p23_i4_random_roots",
+  "p23_i5_centered_three_roots",
+  "p23_i5_minCE_density",
+]
+moreLeanArgs = ["-M", "6144"]
