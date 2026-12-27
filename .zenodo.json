@@ -1,0 +1,19 @@
+{
+  "title": "Erdős Problem #23 (Bipartite Edge Deletion in Triangle-Free Graphs): Standalone Lean 4 Kernel-Verified Partial Theorems and Minimum-Counterexample Reduction",
+  "description": "Self-contained Lean 4 (v4.37.1, Mathlib v4.37.1, 8 modules, zero sorry, zero native_decide, standard axioms only) formalization for canonical Erdős Problem #23 (making any triangle-free graph on 5n vertices bipartite by deleting at most n^2 edges): (1) Near-C5 core stability (erdos_23_of_core99); (2) Universal edge-shell deletion bound (shell_edge_bound) and sparse regime e <= 0.0867 N^2 (good_of_sparse); (3) Complete formal proof for all triangle-free strongly regular graphs and equal-fibre blow-ups (srg_good, 46 theorems, zero external CAS); (4) Edge-degree (deg x + deg y <= 0.388 N) and centered three-root density bounds (good_of_degree_density); (5) Exact minimum-counterexample reduction (erdos23_iff_no_minCE, 172 theorems) matching FormalConjectures/ErdosProblems/23.lean by Iff.rfl.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Italiano, Fabio"
+    }
+  ],
+  "keywords": [
+    "Erdos Problem 23",
+    "triangle-free graphs",
+    "Max-Cut",
+    "extremal graph theory",
+    "Lean 4",
+    "formal verification"
+  ]
+}
